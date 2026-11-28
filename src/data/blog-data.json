@@ -521,6 +521,12 @@
   ],
   "presentations": [
     {
+      "url": "https://speakerdeck.com/jacopen/purattofomu-ha-dare-no-tame-ni-nani-o-hikiukeru-no-ka-ai-ejento-jidai-ni-toi-naosu-platform-engineering",
+      "title": "プラットフォームは誰のために、何を引き受けるのか AIエージェント時代に問い直すPlatform Engineering",
+      "pubDate": "2026-11-27T06:10:48.000Z",
+      "content": "アーキテクチャConference 2026で登壇した資料です"
+    },
+    {
       "url": "https://speakerdeck.com/jacopen/saba-rakku-ha-tsukuru-jidai-3d-purinta-de-tsukuru-10-inchi-rakku-no",
       "title": "サーバーラックは作る時代！ 3Dプリンターで作る10インチラックのススメ",
       "pubDate": "2026-11-15T01:44:30.000Z",
@@ -701,5 +707,5 @@
       "content": "Forkwellさん主催の「今から予測する2024年のPlatform Engineering」で登壇した資料です\r\nhttps://forkwell.connpass.com/event/303922/"
     }
   ],
-  "lastUpdated": "2026-11-17T00:46:28.135Z"
+  "lastUpdated": "2026-11-28T03:22:00.960Z"
 }
