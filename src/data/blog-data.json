@@ -1,6 +1,13 @@
 {
   "blogPosts": [
     {
+      "url": "https://www.pagerduty.co.jp/blog/5-it-myths-that-cost-you-time-and-money/",
+      "title": "時間とコストを奪うIT運用の5つの誤解",
+      "pubDate": "2026-12-01T23:36:00.000Z",
+      "source": "PagerDuty",
+      "sourceUrl": "https://www.pagerduty.co.jp/blog/"
+    },
+    {
       "url": "https://www.pagerduty.co.jp/blog/ask-the-expert-heath-newburn/",
       "title": "Ask the Expert：Heath Newburnが語る、金融サービスにおけるイノベーションとコンプライアンス、レジリエンスの両立",
       "pubDate": "2026-11-30T03:23:12.000Z",
@@ -714,5 +721,5 @@
       "content": "Forkwellさん主催の「今から予測する2024年のPlatform Engineering」で登壇した資料です\r\nhttps://forkwell.connpass.com/event/303922/"
     }
   ],
-  "lastUpdated": "2026-12-01T09:58:49.918Z"
+  "lastUpdated": "2026-12-02T16:52:05.440Z"
 }
