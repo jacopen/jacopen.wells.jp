@@ -1,6 +1,13 @@
 {
   "blogPosts": [
     {
+      "url": "https://www.pagerduty.co.jp/blog/how-should-you-compensate-your-employees/",
+      "title": "オンコール業務に対する従業員への適切な報酬とは？",
+      "pubDate": "2026-12-08T00:29:25.000Z",
+      "source": "PagerDuty",
+      "sourceUrl": "https://www.pagerduty.co.jp/blog/"
+    },
+    {
       "url": "https://www.pagerduty.co.jp/blog/operations-as-code/",
       "title": "Operations as Code：PagerDutyで実現するオペレーショナルエクセレンス",
       "pubDate": "2026-12-04T23:36:00.000Z",
@@ -728,5 +735,5 @@
       "content": "Forkwellさん主催の「今から予測する2024年のPlatform Engineering」で登壇した資料です\r\nhttps://forkwell.connpass.com/event/303922/"
     }
   ],
-  "lastUpdated": "2026-12-05T02:57:08.440Z"
+  "lastUpdated": "2026-12-08T07:09:51.725Z"
 }
